@@ -1,0 +1,1 @@
+For instal you need user and pasword on your mysql or xampp
